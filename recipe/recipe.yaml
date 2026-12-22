@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqlframe
-  version: "4.13.0"
+  version: "4.13.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sqlframe-${{ version }}.tar.gz
-  sha256: 1ca34270f564f96ad965f71f1041f5866758fe611b7f77c66e2ae23ee317028d
+  sha256: 38591feb3ae221c84cd36737ab6279a548b4ac4d16d889d6aa6fff6c4a9acb64
 
 build:
   number: 0
